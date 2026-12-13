@@ -1,6 +1,6 @@
 {
   "name": "@nmai_wu/dsh-selection-followup",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "在 DSH 回答中选中文字，生成带定位与引用的追问，支持编号累积与回跳原文。",
   "license": "MIT",
   "keywords": [
