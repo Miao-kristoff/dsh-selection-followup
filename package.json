@@ -1,0 +1,54 @@
+{
+  "name": "@nmai_wu/dsh-selection-followup",
+  "version": "1.0.0",
+  "description": "在 DSH 回答中选中文字，生成带定位与引用的追问，支持编号累积与回跳原文。",
+  "license": "MIT",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "selection",
+    "quote",
+    "follow-up"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Miao-kristoff/dsh-selection-followup.git"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/client.js",
+    "lib/index.js",
+    "README.md",
+    "DESIGN.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "client": {
+      "inject": [
+        "slots",
+        "sessions",
+        "uiConversation"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "test": "sh scripts/test.sh",
+    "sync": "sh scripts/sync.sh"
+  }
+}
