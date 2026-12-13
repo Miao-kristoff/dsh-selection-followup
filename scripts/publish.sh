@@ -30,7 +30,7 @@ NODE_BIN="$(find_node)" || { echo "找不到 Node，可设置 NODE=/path/to/node
 PNPM_JS="$(find_pnpm)" || { echo "找不到 pnpm，可设置 PNPM=/path/to/pnpm.mjs" >&2; exit 1; }
 
 PLUGIN_DIR="$ROOT"
-BUNDLE_DIR="$(cd "$ROOT/../dsh-selection-followup-bundle" && pwd)"
+BUNDLE_DIR="$ROOT/bundle"
 
 publish_one() {
   dir="$1"

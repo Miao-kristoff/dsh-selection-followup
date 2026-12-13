@@ -1,0 +1,3 @@
+- insert:
+    - id: selection-followup
+      name: '@nmai_wu/dsh-selection-followup'
