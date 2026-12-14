@@ -1,6 +1,6 @@
 {
   "name": "@nmai_ch/dsh-selection-followup-bundle",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "NMAI 追问插件的组合包：一键安装并启用「选中文字 → 追问」。",
   "license": "MIT",
   "keywords": [
@@ -32,7 +32,7 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@nmai_ch/dsh-selection-followup": "1.0.2"
+    "@nmai_ch/dsh-selection-followup": "1.0.3"
   },
   "dsh": {
     "bundle": {
