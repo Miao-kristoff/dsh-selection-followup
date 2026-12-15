@@ -1,0 +1,45 @@
+{
+  "format": 1,
+  "title": "NMAI 插件",
+  "description": "NMAI 内部 DSH 插件索引。",
+  "metadata": {
+    "categories": {
+      "chat": { "title": "对话增强" }
+    },
+    "labels": {
+      "internal": { "title": "内部测试" }
+    }
+  },
+  "plugins": [
+    {
+      "name": "@nmai_ch/dsh-selection-followup-bundle",
+      "title": "追问（选中文字引用）",
+      "description": "在 DSH 回答中选中文字，生成带定位与引用的追问；支持编号累积、跳回原文、历史锚点与使用统计。",
+      "author": "NMAI",
+      "homepage": "https://github.com/Miao-kristoff/dsh-selection-followup",
+      "repository": {
+        "url": "https://github.com/Miao-kristoff/dsh-selection-followup",
+        "directory": "bundle"
+      },
+      "metadata": {
+        "category": "chat",
+        "keywords": ["selection", "quote", "follow-up", "追问", "引用"],
+        "labels": ["internal"]
+      },
+      "versions": [
+        {
+          "version": "1.0.3",
+          "publishTimestamp": 1797220360,
+          "source": { "type": "npm", "registry": "https://registry.npmjs.org/" },
+          "engines": { "dsh": ">=0.2.0 <0.3.0" }
+        },
+        {
+          "version": "1.0.2",
+          "publishTimestamp": 1797218901,
+          "source": { "type": "npm", "registry": "https://registry.npmjs.org/" },
+          "engines": { "dsh": ">=0.2.0 <0.3.0" }
+        }
+      ]
+    }
+  ]
+}
