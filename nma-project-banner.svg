@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4ff"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect x="80" y="90" width="64" height="64" rx="32" fill="#3b82f6"/>
+  <text x="112" y="136" font-size="36" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">❝</text>
+  <text x="170" y="128" font-size="40" font-weight="600" fill="#0f172a" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">追问</text>
+  <text x="170" y="176" font-size="24" fill="#475569" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">在 DSH 回答中选中文字，生成带定位与引用的追问</text>
+  <text x="170" y="236" font-size="18" fill="#64748b" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">编号累积 · 跳回原文 · 键盘操作 · 本地统计</text>
+  <text x="170" y="300" font-size="16" fill="#94a3b8" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif">NMAI · DSH plugin · v1.0.3</text>
+</svg>
