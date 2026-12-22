@@ -94,3 +94,11 @@ sh scripts/sync.sh desktop  # 只同步某个 profile
 ```
 
 改完客户端代码后，需要在「设置 → 插件」里把本插件关掉再打开（或重启 DSH）才会生效。
+
+## 市场索引
+
+L4 索引地址（GitHub raw 可能较慢，推荐 jsDelivr）：
+
+```text
+https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@main/market-index.json
+```

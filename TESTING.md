@@ -86,6 +86,12 @@ dsh plugin --profile <profile名> add @nmai_ch/dsh-selection-followup-bundle@1.0
 
 崩溃日志路径：`~/Library/Logs/DeepSeek Harness/`。
 
+## 5.1 市场索引（可选）
+
+```text
+https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@main/market-index.json
+```
+
 ## 6. 版本与更新
 
 - 测试期间固定使用同一版本，避免矩阵混乱；
