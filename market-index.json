@@ -4,10 +4,9 @@
   "description": "NMAI 内部 DSH 插件索引。",
   "metadata": {
     "categories": {
-      "chat": { "title": "对话增强" }
-    },
-    "labels": {
-      "internal": { "title": "内部测试" }
+      "chat": {
+        "title": "对话增强"
+      }
     }
   },
   "plugins": [
@@ -23,21 +22,36 @@
       },
       "metadata": {
         "category": "chat",
-        "keywords": ["selection", "quote", "follow-up", "追问", "引用"],
-        "labels": ["internal"]
+        "keywords": [
+          "selection",
+          "quote",
+          "follow-up",
+          "追问",
+          "引用"
+        ]
       },
       "versions": [
         {
           "version": "1.0.3",
           "publishTimestamp": 1797220360,
-          "source": { "type": "npm", "registry": "https://registry.npmjs.org/" },
-          "engines": { "dsh": ">=0.2.0 <0.3.0" }
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
         },
         {
           "version": "1.0.2",
           "publishTimestamp": 1797218901,
-          "source": { "type": "npm", "registry": "https://registry.npmjs.org/" },
-          "engines": { "dsh": ">=0.2.0 <0.3.0" }
+          "source": {
+            "type": "npm",
+            "registry": "https://registry.npmjs.org/"
+          },
+          "engines": {
+            "dsh": ">=0.2.0 <0.3.0"
+          }
         }
       ]
     }
