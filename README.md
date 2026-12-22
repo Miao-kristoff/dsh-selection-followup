@@ -100,5 +100,5 @@ sh scripts/sync.sh desktop  # 只同步某个 profile
 L4 索引地址（GitHub raw 可能较慢，推荐 jsDelivr）：
 
 ```text
-https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@main/market-index.json
+https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@market-2026-12-22/market-index.json
 ```

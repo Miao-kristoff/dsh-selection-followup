@@ -89,7 +89,7 @@ dsh plugin --profile <profile名> add @nmai_ch/dsh-selection-followup-bundle@1.0
 ## 5.1 市场索引（可选）
 
 ```text
-https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@main/market-index.json
+https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@market-2026-12-22/market-index.json
 ```
 
 ## 6. 版本与更新

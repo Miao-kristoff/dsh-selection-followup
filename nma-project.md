@@ -43,7 +43,7 @@ Wu
 ### 方式二：通过「发现」页
 
 1. 设置 → 插件 → 发现 → 添加索引源；
-2. 填入市场索引：`https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@main/market-index.json`；
+2. 填入市场索引：`https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@market-2026-12-22/market-index.json`；
 3. 找到「追问（选中文字引用）」，点安装。
 
 安装后**完全退出并重新打开 DSH**。
@@ -56,7 +56,7 @@ DSH `>=0.2.0 <0.3.0`（已在 `0.2.2-rc.1` 验证）。
 
 - 源码与文档：https://github.com/Miao-kristoff/dsh-selection-followup
 - 内部测试指南：https://github.com/Miao-kristoff/dsh-selection-followup/blob/main/TESTING.md
-- 市场索引：https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@main/market-index.json
+- 市场索引：https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@market-2026-12-22/market-index.json
 - 问题反馈：https://github.com/Miao-kristoff/dsh-selection-followup/issues
 
 ## 隐私
