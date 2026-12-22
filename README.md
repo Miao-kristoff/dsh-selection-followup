@@ -1,4 +1,37 @@
-# dsh-selection-followup（v0.4.1）
+# 追问 · dsh-selection-followup
+
+[![npm version](https://img.shields.io/npm/v/@nmai_ch/dsh-selection-followup-bundle?label=npm)](https://www.npmjs.com/package/@nmai_ch/dsh-selection-followup-bundle)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/Miao-kristoff/dsh-selection-followup?style=flat)](https://github.com/Miao-kristoff/dsh-selection-followup/stargazers)
+
+![追问](nma-project-banner.svg)
+
+在 DSH 回答中选中一段文字，把它变成一条带定位与引用的追问。适合需要在长回答里追问细节、核对依据、让模型逐条回答的场景。
+
+## 安装
+
+在 DSH 插件管理器里安装组合包（推荐）：
+
+```text
+@nmai_ch/dsh-selection-followup-bundle@1.0.3
+```
+
+或者通过「发现」页：添加市场索引
+
+```text
+https://cdn.jsdelivr.net/gh/Miao-kristoff/dsh-selection-followup@market-2026-12-22/market-index.json
+```
+
+然后搜索「追问」。安装后需完全退出并重开 DSH。
+
+适用 DSH：`>=0.2.0 <0.3.0`（已在 `0.2.2-rc.1` 验证）。
+
+## 文档
+
+- [设计约定与取舍](DESIGN.md)
+- [内部测试指南](TESTING.md)
+- [发布步骤](RELEASE.md)
+- [变更记录](CHANGELOG.md)
 
 在 DSH 回答中选中文字后，选区工具条出现「追问」→ 选意图或自己写问题 → 生成带定位与引用的追问条目，按编号追加到输入框，最后一次性发给 Agent。
 
